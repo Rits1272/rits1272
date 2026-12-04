@@ -29,4 +29,4 @@ Go · Rust · Ruby · Python · TypeScript · Kubernetes · Docker · PostgreSQL
 
 #### Elsewhere
 
-[LinkedIn](https://linkedin.com/in/rits1272) · [X](https://x.com/rits1272) · [Medium](https://medium.com/@ritikjain1272)
+[LinkedIn](https://linkedin.com/in/rits1272) · [Medium](https://medium.com/@ritikjain1272)
