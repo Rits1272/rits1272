@@ -10,7 +10,7 @@
   <a href="https://medium.com/@ritikjain1272"><img alt="Medium" src="https://img.shields.io/badge/Medium-ritikjain1272-000000?style=flat-square&logo=medium&logoColor=white"></a>
 </p>
 
-I build the **App Live** product at BrowserStack. The patent is for a feature I built there. On the infrastructure side, I moved a critical service from EC2 to Kubernetes and built a transparent proxy that turns Layer 3 traffic into Layer 7.
+I like working across the whole stack, from the product features people use every day to the networks and infrastructure underneath them. Outside work, I build open-source tools and write about what I learn along the way.
 
 ### Writing
 
