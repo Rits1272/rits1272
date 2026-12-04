@@ -12,7 +12,7 @@
 
 I like working across the whole stack, from the product features people use every day to the networks and infrastructure underneath them. Outside work, I build open-source tools and write about what I learn along the way.
 
-I work AI-first: coding agents are part of how I design, build and review software every day. I also build tools for agents, such as [an MCP server](https://github.com/Rits1272/allowance) that lets an agent pay for APIs only within limits its owner sets, and [an nginx module](https://github.com/ngx-l402/ngx-l402) that lets APIs charge agents per request.
+I work AI-first: coding agents are part of how I design, build and review software every day. I also build tools for agents. I wrote [an MCP server](https://github.com/Rits1272/allowance) that lets an agent pay for APIs only within limits its owner sets, and I contribute to [an nginx module](https://github.com/ngx-l402/ngx-l402) that lets APIs charge agents per request.
 
 ### Writing
 
